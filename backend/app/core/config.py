@@ -2,6 +2,11 @@ import os
 
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./scamshield.db")
+
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql+psycopg://", 1)
+elif DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = DATABASE_URL.replace("postgresql://", "postgresql+psycopg://", 1)
 APP_ENV = os.getenv("APP_ENV", "development")
 SESSION_SECRET_KEY = os.getenv("SESSION_SECRET_KEY", "development-only-change-me-before-deploying")
 SESSION_COOKIE = "scamshield_session"
