@@ -380,6 +380,7 @@ Datasets and Attribution
 2. PhiUSIIL Phishing URL Dataset --- Prasad, A. & Chandra, S.
    (2024), UCI Machine Learning Repository, licensed under CC BY 4.0.
    https://archive.ics.uci.edu/dataset/967/phiusil+phishing+url+dataset
+   
 License
 The project code is licensed under the MIT License. Dataset terms
 and attribution requirements remain with their respective providers.
